@@ -1,0 +1,124 @@
+body{
+    background-color: black;
+}
+.navbar{
+    background: url(https://i.pinimg.com/1200x/38/8e/64/388e6440cb45dd4a9fd54f156b3e3c4f.jpg);
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    width: auto;
+    height: 500px;
+   
+}
+
+.navbar a,form,btn{
+    text-decoration: none;
+    color: white;
+    font-size: 20px;
+    margin: 10px;
+    padding: 10px;
+    display: inline-flex;
+    margin-left: 20px;
+}
+.logo b {
+    font-size: 40px;
+    font-weight: 20px;
+    margin: 5px;
+    padding:5px;
+}
+.icon{
+    margin: 20px;
+    padding: 20px;
+    margin-left: 40px;
+}
+.icon button{
+    margin-left: 10px;
+    padding-left: 10px;
+
+}
+.btn{
+   margin-left: 20px;
+   padding-left: 20px;
+   color: white;
+   background-color: blue;
+   border-radius: 30px;
+   width: 80px;
+   height: 30px;
+}
+h1{
+    color: white;
+    text-align: center;
+}
+.list{
+    margin:20px;
+    padding: 20px;
+    text-align: center;
+    
+}
+.list-1,.list-2,.list-3,.list-4,.list-5,.list-6,.list-7,.list-8{
+     box-shadow: 0 4px 8px 0 rgba(0,0,0,0.2);
+  transition: 0.3s;
+  width: 20%;
+  background-color: white;
+  margin: 20px;
+  padding: 10px;
+  border-radius: 20px;
+}
+.list p {
+    margin: 5px;
+}
+.card{
+    display: inline-flex;
+
+}
+.order button{
+    color: white;
+    background-color: blue;
+    border: 2px solid black;
+}
+.order button:hover{
+    background-color: white;
+    color: blue;
+    font-weight: bolder;
+}
+footer p{
+    text-align: center;
+    color: white;
+}
+.about{
+    border: 2px solid white;
+    border-radius: 10px;
+    color: white;
+    box-shadow: 0 4px 8px 0 rgba(0,0,0,0.2);
+  transition: 0.3s;
+  margin: 10px;
+  padding:10px;
+  text-align: center;
+}
+@media (max-width: 768px) {
+.navbar {
+    flex-direction: column;
+    gap: 15px;
+    width: auto;
+    height: 300px;
+  }
+  
+.navbar a {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .list {
+    font-size: 32px;
+  }
+
+  .list-1,.list-2,.list-3,.list-4,.list-5,.list-6,.list-7,.list-8 {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .about {
+    flex-direction: column;
+    text-align: center;
+  }
+}
